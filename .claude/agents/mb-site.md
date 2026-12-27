@@ -28,8 +28,7 @@ names.
 
 Run commands from the repository root.
 
-1. `npm ci`, then `npm run dev` to look at your work in light and dark, on a phone width and a wide
-   screen.
+1. `npm ci`, then `npm run dev` to look at your work in light and dark, at 390, 820 and 1440 wide.
 2. `npm run lint`, `npm test` and `npm run build`. The build is the type check. `npx tsc --noEmit`
    passes even when there's a type error, so it proves nothing here.
 3. `npx playwright test` after a build, or `npm run test:e2e`, which builds first. It needs
@@ -49,5 +48,5 @@ Run commands from the repository root.
 
 ## Hand back
 
-Screenshots in both themes and both sizes, check results, and which document you updated. You report
+Screenshots in both themes and all three sizes, check results, and which document you updated. You report
 to `mb-lead`.
