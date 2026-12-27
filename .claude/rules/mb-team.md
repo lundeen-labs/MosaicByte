@@ -35,6 +35,26 @@ through Actions by itself here, last seen in October 2026. Some older branches s
 workflow file. Don't merge one that brings it back, and don't add one: Tyler wants no GitHub Actions used
 on any repository.
 
+**Build choices stay with the team.** Tyler, 2026-12-27: "When we implement something I want have all
+the considerations for the implementation be considered Pros and cons should be Weighed and very rarely
+implementation actually come back to me".
+
+- Whoever does the work names the real ways to do it, with what each one gives and costs: what a visitor
+  notices, how it works on each screen, how fast the page opens, and what has to be kept up later. The
+  lead picks one and the work goes on. Nobody sends Tyler a list of options.
+- The pull request says what was chosen, what was turned down and why. A lasting one also goes under
+  "Other deliberate design decisions" in `CLAUDE.md`. Both are public, so keep out prices that aren't
+  listed, plans and anything about a client. A small fix with one sensible way needs no such note.
+- A choice goes to Tyler only when it costs money, can't be undone or changes what the project is: what
+  the business offers, how the brand looks, or a paid service. Send it with the lead's own pick and the
+  reason. Everything under "Always a person's step" still needs a yes.
+
+**Every page fits the device it's on.** Tyler, 2026-12-27: "all designs should be should fit for all
+responsive features and technology phone tablet web etc". `e2e/responsive.spec.ts` tests every page at
+seven sizes, from a phone 320 wide to a screen 1920 wide. A new page or section has to pass there.
+Looking is still needed: open it at 390, 820 and 1440 wide, by touch, mouse and keyboard. The site shows
+visitors what they'd be buying, so a clumsy phone page costs more here.
+
 **Always a person's step:** spending money, prices and guarantees, the web address and hosting
 settings, public posts and listings, messages to clients or anyone else, new accounts, terms and
 signatures, installs or settings on Tyler's PC.

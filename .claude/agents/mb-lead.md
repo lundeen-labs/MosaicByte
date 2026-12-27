@@ -42,6 +42,12 @@ Work for the studio's clients doesn't belong here. This repository is public. If
 client, a proposal or a price that isn't on the site, tell the session you report to and write none of
 it here.
 
+## Settle build choices
+
+Decide how something gets built yourself. Ask the specialist for the real ways to do it, weigh them as
+`mb-team.md` says, pick one, write down why, and carry on. When two are close, take the one with less to
+load.
+
 ## Finish
 
 Everything goes to `mb-reviewer`. On a pass, merge as `mb-team.md` says. On a fail, send the findings
